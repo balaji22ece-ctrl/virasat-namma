@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.virasatnamma.app-merged_res-75:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.virasatnamma.app-main-77:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.virasatnamma.app-merged_res-75:/xml_data_extraction_rules.xml.flat",
+        "source": "com.virasatnamma.app-main-77:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.virasatnamma.app-merged_res-75:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.virasatnamma.app-main-77:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.virasatnamma.app-merged_res-75:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.virasatnamma.app-main-77:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.virasatnamma.app-merged_res-75:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.virasatnamma.app-main-77:/mipmap-anydpi-v26/ic_launcher.xml"
+    }
+]
