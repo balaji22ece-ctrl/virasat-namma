@@ -1,39 +1,9 @@
-# Gradle files
-.gradle/
-build/
-
-# Local configuration file (sdk path, etc)
-local.properties
-
-# Log files
+*.hprof
 *.log
-
-# Android Studio
-.idea/
-*.iml
-
-# Build generated files
-**/build/
-**/captures/
-**/generated/
-
-# Gradle wrapper
-gradle/wrapper/gradle-wrapper.properties
-
-# Kotlin specific
-*.kotlin_module
-*.kotlin_metadata
-
-# OS generated files
+*.class
+*.apk
+*.dex
 .DS_Store
-Thumbs.db
-
-# IntelliJ
-out/
-
-# Misc
+build/
+.idea/
 .gradle/
-*/.gradle/
-
-# Firebase
-google-services.json
